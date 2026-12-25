@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: grakel
-  version: "0.1.11"
+  version: "0.1.12"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 36e4e6636b3a5657b820aa1b0d01e5f1f3ff0e13bd5d82449f68d07403f411a4
+  sha256: d2c9afe923d0cf198ee579d1675485ca3c815f49aa027ab4c9f03c11d5ebc01e
 
 build:
-  number: 2
+  number: 0
   skip: match(python, ">=3.13")
   script: ${{ PYTHON }} -m pip install . -vv
 
